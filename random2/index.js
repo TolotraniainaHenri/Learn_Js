@@ -1,0 +1,25 @@
+// RANDOM GENERATOR
+
+const myButton = document.getElementById("myButton");
+const mylabel1 = document.getElementById("label1");
+const mylabel2 = document.getElementById("label2");
+const mylabel3 = document.getElementById("label3");
+const mylabel4 = document.getElementById("label4");
+
+const min = 1;
+const max = 6;
+
+let randomNum1;
+let randomNum2;
+let randomNum3;
+
+myButton.onclick = function(){
+    randomNum1 = Math.floor( Math.random() * max) + min;
+    randomNum2 = Math.floor( Math.random() * max) + min;
+    randomNum3 = Math.floor( Math.random() * max) + min;
+    mylabel1.textContent = randomNum1;
+    mylabel2.textContent = randomNum2;
+    mylabel3.textContent = randomNum3;
+    mylabel4.textContent = ('Random : ')+randomNum1 + randomNum2 +randomNum3;
+
+}

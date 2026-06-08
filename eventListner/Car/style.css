@@ -1,0 +1,8 @@
+#myButton {
+  font-size: 4em;
+  border-radius: 10px;
+  border: none;
+  color: aliceblue;
+  font-weight: bold;
+  background: linear-gradient(360deg, black 0% 0%, red 90%);
+}
